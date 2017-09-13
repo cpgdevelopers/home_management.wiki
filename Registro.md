@@ -1,3 +1,14 @@
-El usuario administrador ingresa a la aplicación y da clic en la opción registrarse, dónde definirá la dirección de correo electrónico, y la contraseña, con confirmación para darse de alta.
-Una vez que envía los datos, el sistema valida la no duplicidad, si es así, guarda los datos y envía un correo a la dirección ingresada para que el usuario pueda confirmar dicha dirección de correo. En caso de duplicidad, el sistema mostrará un aviso y no registrará nada.
-El registro se dará por terminado, una vez que el usuario confirme la cuenta de correo.
+Como usuario administrador quiero darme de alta en la aplicación para poder usarla para la administración de mi hogar.
+
+*Criterios de aceptación:*
+
+Los datos para darse de alta son:
+
+- Cuenta de correo electrónico válida
+- Contraseña a utilizar en la aplicación, mínimo de 8 caracteres, los cuales pueden ser letras y números solamente, las letras pueden ser mayúsculas o minúsculas. La longitud máxima de caracteres será de 20.
+
+*Adicionales:*
+
+Al enviar los datos, el sistema validará que el correo ingresado no se encuentre ya registrado.
+
+Al registrarse, el usuario tendrá que confirmar la cuenta de correo electrónico para concluir su registro.
