@@ -1,0 +1,3 @@
+El usuario administrador ingresa a la aplicación y da clic en la opción registrarse, dónde definirá la dirección de correo electrónico, y la contraseña, con confirmación para darse de alta.
+Una vez que envía los datos, el sistema valida la no duplicidad, si es así, guarda los datos y envía un correo a la dirección ingresada para que el usuario pueda confirmar dicha dirección de correo. En caso de duplicidad, el sistema mostrará un aviso y no registrará nada.
+El registro se dará por terminado, una vez que el usuario confirme la cuenta de correo.
