@@ -8,4 +8,4 @@ Para confirmar la cuenta de correo, el sistema enviará a dicha cuenta un link q
 
 Al usar el link o la url de confirmación, el sistema cambiará el estatus del usuario a aceptado, y mostrará la pantalla de ingreso a la aplicación.
 
-[[Anterior|US01 Registro]] | [[Lista de Historias|Historias de Usuario]]
+[[Anterior|US01 Registro]] | [[Lista de Historias|Historias de Usuario]] | [[Siguiente|US03 Crear Hogar]]
