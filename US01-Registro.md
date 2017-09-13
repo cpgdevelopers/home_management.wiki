@@ -12,3 +12,5 @@ Los datos para darse de alta son:
 Al enviar los datos, el sistema validará que el correo ingresado no se encuentre ya registrado.
 
 Al registrarse, el usuario tendrá que confirmar la cuenta de correo electrónico para concluir su registro.
+
+[[Siguiente|US02 Confirmar registro]] | [[Lista de Historias|Historias de Usuario]]
