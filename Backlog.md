@@ -1,6 +1,16 @@
-# Registro
-# Crear hogar
-# Definir Integrantes
+# Registro y configuración
+
+Para registrarse, se necesitará una cuenta de correo electrónico válida y la contraseña que el usuario quiera usar para autentificarse. Al registrarse en la aplicación, se considerá al usuario como el administrador.
+
+## Crear hogar
+
+Una vez registrado el usuario administrador, tendrá que crear el hogar correspondiente.
+
+## Definir Integrantes
+
+El administrador podrá en cualquier momento registrar integrantes del hogar, creándoles un usuario, requiriendo para ello un nombre de usuario y definiéndoles una contraseña, y asignándoles el rol correspondiente (administrador o participante)
+
+# Secciones
 
 ## Gestión de la despensa
 
@@ -38,7 +48,9 @@
 - Listados generales de cada sección por período de tiempo
 - Comparativos de gastos por mes, en el período indicado: de despensa, servicios, ambos.
 
+# Adicionales 
+
 ## Perfiles de los integrantes
 
-- Administrador principal: crea/anula integrantes y define sus perfiles, crea/edita cualquier registro, define los participantes de un evento de cualquiera de las secciones, acepta/rechaza registros solicitados en las distintas secciones por los integrantes "Participantes".
+- Administrador: crea/anula integrantes y define sus perfiles, crea/edita cualquier registro, define los participantes de un evento de cualquiera de las secciones, acepta/rechaza registros solicitados en las distintas secciones por los integrantes "Participantes".
 - Participante: puede agregar nuevos registros en las distintas secciones, pero con estatus de solicitado; agregar comentarios a un registro, o evento.
